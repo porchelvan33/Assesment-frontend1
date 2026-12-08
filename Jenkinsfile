@@ -17,7 +17,7 @@ pipeline {
         stage('Checkout') {
             steps {
                 git branch: 'porchelvan',
-                    url:    'https://github.com/HRMsOwn/Assessment-Frontend.git'
+                    url:    'https://github.com/porchelvan33/Assesment-frontend1.git'
             }
         }
 
